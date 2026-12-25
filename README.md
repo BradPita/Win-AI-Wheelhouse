@@ -10,7 +10,7 @@
     面向 Windows 平台的 AI 预编译 Python 轮子合集
     <br />
     <br />
-    <strong>⏱️ 最后自动更新（UTC）：<!-- START_LAST_UPDATED -->2026-12-24T06:54:48.827266+00:00<!-- END_LAST_UPDATED --></strong>
+    <strong>⏱️ 最后自动更新（UTC）：<!-- START_LAST_UPDATED -->2026-12-25T07:13:02.968716+00:00<!-- END_LAST_UPDATED --></strong>
   </p>
 </div>
 
@@ -347,6 +347,7 @@ PyTorch 官方音频处理库，提供音频 I/O、转换和特征提取等功�
 | `3.0.0` | `3.9` | `2.14` | `13.2` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn_3-3.0.0%2Bcu132torch2.14gite2743ab-cp39-abi3-win_amd64.whl) |
 | `3.0.0` | `3.9` | `2.15` | `13.2` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0%2Bcu132torch2.15gite2743ab-cp39-abi3-win_amd64.whl) |
 | `3.0.0` | `3.9` | `2.15` | `13.4` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0%2Bcu134torch2.15gite2743ab-cp39-abi3-win_amd64.whl) |
+| `3.0.0` | `3.9` | `2.16` | `13.2` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0%2Bcu132torch2.16gite2743ab-cp39-abi3-win_amd64.whl) |
 | `3.0.0` | `3.9` | `2.16` | `13.4` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0%2Bcu134torch2.16gite2743ab-cp39-abi3-win_amd64.whl) |
 | `3.0.0` | `3.9` | `2.16` | `13.5` | — | mjun0812 | [Link](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0%2Bcu135torch2.16gite2743ab-cp39-abi3-win_amd64.whl) |
 <!-- END_FLASHATTENTION_TABLE -->
